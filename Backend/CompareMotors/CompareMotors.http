@@ -1,0 +1,6 @@
+@CompareMotors_HostAddress = http://localhost:5258
+
+GET {{CompareMotors_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
